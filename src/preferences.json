@@ -14,14 +14,14 @@
   {
     "property": "mod.containerhalo.inactive-opacity",
     "label": "Inactive container halo opacity:",
-    "type": "number",
+    "type": "string",
     "defaultValue": "0.8",
     "placeholder": "0.8"
   },
   {
     "property": "mod.containerhalo.active-opacity",
     "label": "Active container halo opacity:",
-    "type": "number",
+    "type": "string",
     "defaultValue": "1",
     "placeholder": "1"
   },
