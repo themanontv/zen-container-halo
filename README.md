@@ -5,6 +5,19 @@ Ever find that little line a bit annoying and want a full "container" for your t
 
 ![image](images/containers.png "multiple containers with unselected tabs highlighted")
 
+## Installation
+
+### Sine
+[Sine](https://github.com/CosmoCreeper/Sine) is a community mod manager for Zen and other Firefox-based browsers.
+
+1. Install the latest release of Sine.
+2. In Sine's settings, paste this repository 'themanontv/zen-container-halo' into the Sine install box.
+
+Sine installs straight from this repository, so you get updates as soon as they're published here.
+
+### Zen Mods store
+Search for "Container Halo" in Zen's mod store.
+
 ## Preferences
 You can customise how you want this mod to look to suit your needs and you can customise some of it's behaviour as well.
 
