@@ -30,4 +30,4 @@ You can customise how you want this mod to look to suit your needs and you can c
 - inactive-opacity: This tweaks the opacity of the inactive container halo
 - active-opacity: This tweaks the opacity of the active container halo
 - Thickness: This alters the thickness of the halo around container tabs
-- Glow: This changes how much the active container tab glows... ooooh fancy
+- Glow: This changes how much the active container tab glows... ooooh fancy. I recommend trying 4px!
