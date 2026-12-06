@@ -13,7 +13,7 @@ Ever find that little line a bit annoying and want a full "container" for your t
 [Install](https://github.com/CosmoCreeper/Sine#%EF%B8%8F-installation) the latest release of Sine and then find this mod in the [Sine Store](https://sineorg.github.io/store/)! It should show up in the mod section of your browser once Sine is installed and work immediately.
 
 #### Manual Install in Sine
-In Sine's settings, paste this repository `themanontv/zen-container-halo` into the Sine install box.
+If the above isn't working then... in Sine's settings, paste this repository `themanontv/zen-container-halo` into the Sine install box.
 
 ![image](images/sine_install.png "Image showing the local install box in Sine settings")
 
