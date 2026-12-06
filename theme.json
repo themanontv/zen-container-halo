@@ -10,7 +10,7 @@
   "preferences": "src/preferences.json",
   "readme": "https://raw.githubusercontent.com/themanontv/zen-container-halo/main/README.md",
   "author": "themanontv",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "tags": ["containers", "tabs", "halo", "highlight"],
   "createdAt": "2025-10-20",
   "updatedAt": "2026-12-06",

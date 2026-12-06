@@ -15,6 +15,7 @@
         transparent
       ) !important;
     opacity: var(--mod-containerhalo-active-opacity, 1) !important;
+    box-shadow: 0 0 var(--mod-containerhalo-glow, 0px) var(--identity-tab-color, var(--tab-group-color-gray-invert)) !important;
     border-left: var(--mod-containerhalo-thickness, 2.5px) solid
       color-mix(
         in srgb,
@@ -65,6 +66,7 @@
         transparent
       ) !important;
     opacity: var(--mod-containerhalo-active-opacity, 1) !important;
+    box-shadow: 0 0 var(--mod-containerhalo-glow, 0px) var(--identity-tab-color, var(--tab-group-color-gray-invert)) !important;
     border-left: var(--mod-containerhalo-thickness, 2.5px) solid
       color-mix(
         in srgb,
