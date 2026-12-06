@@ -2,7 +2,7 @@
 //
 // Paste this file into Zen's Browser Console (Cmd+Shift+J) once per session.
 // Every half second it:
-//   - reloads src/userChrome.css if it changed
+//   - reloads src/chrome.css if it changed
 //   - re-reads src/preferences.json if it changed, creating any missing
 //     settings in about:config with their defaults
 //   - passes the current settings to the CSS, the way Zen does for installed mods
@@ -28,7 +28,7 @@
     for (const part of [...REPO, "src", name]) file.append(part);
     return file;
   }
-  const cssFile = repoFile("userChrome.css");
+  const cssFile = repoFile("chrome.css");
   const prefsFile = repoFile("preferences.json");
 
   win.__zenHaloDev?.stop();
