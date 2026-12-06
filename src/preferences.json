@@ -31,5 +31,12 @@
     "type": "string",
     "defaultValue": "2.5px",
     "placeholder": "2.5px"
+  },
+  {
+    "property": "mod.containerhalo.glow",
+    "label": "Halo glow (needs the px unit e.g. 4px):",
+    "type": "string",
+    "defaultValue": "0px",
+    "placeholder": "0px"
   }
 ]

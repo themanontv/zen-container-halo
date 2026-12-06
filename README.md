@@ -1,17 +1,21 @@
 # Zen Container Halo
-A mod for zen browser that highlights Firefox containers around the whole tab... even while inactive.
+A mod for Zen browser that highlights Firefox containers around the whole tab... even while inactive.
 
 Ever find that little line a bit annoying and want a full "container" for your tab? Do you want those tabs highlighted even when not being used? This solves that issue.
 
-![image](images/containers.png "multiple containers with unselected tabs highlighted")
+![image](images/containers.png "Multiple containers with tabs highlighted")
 
 ## Installation
 
 ### Sine
 [Sine](https://github.com/CosmoCreeper/Sine) is a community mod manager for Zen and other Firefox-based browsers.
 
-1. Install the latest release of Sine.
-2. In Sine's settings, paste this repository 'themanontv/zen-container-halo' into the Sine install box.
+1. [Install](https://github.com/CosmoCreeper/Sine#%EF%B8%8F-installation) the latest release of Sine.
+2. In Sine's settings, paste this repository `themanontv/zen-container-halo` into the Sine install box.
+
+![image](images/sine_install.png "Image showing the local install box in Sine settings")
+
+I'm working on getting this added to the Sine Store...
 
 Sine installs straight from this repository, so you get updates as soon as they're published here.
 
@@ -26,3 +30,4 @@ You can customise how you want this mod to look to suit your needs and you can c
 - inactive-opacity: This tweaks the opacity of the inactive container halo
 - active-opacity: This tweaks the opacity of the active container halo
 - Thickness: This alters the thickness of the halo around container tabs
+- Glow: This changes how much the active container tab glows... ooooh fancy. I recommend trying 4px!
