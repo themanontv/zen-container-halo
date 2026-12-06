@@ -1,47 +1,101 @@
-.tabbrowser-tab[usercontextid]:is([selected],
-[visuallyselected],
-[multiselected]):has(.tab-context-line)
-  .tab-background {
-  background-color: color-mix(
-    in srgb,
-    var(--identity-tab-color, var(--tab-group-color-gray-invert)) 10%,
-    transparent
-  ) !important;
-  border: 2.5px solid
-    color-mix(
+@media not -moz-pref("mod.containerhalo.hide-default-container") {
+  .tabbrowser-tab[usercontextid]:is([selected],
+  [visuallyselected],
+  [multiselected]):has(.tab-context-line)
+    .tab-background {
+    background-color: color-mix(
       in srgb,
-      var(--identity-tab-color, var(--tab-group-color-gray-invert)) 90%,
+      var(--identity-tab-color, var(--tab-group-color-gray-invert)) 10%,
       transparent
     ) !important;
-  opacity: 1 !important;
-  border-left: 2px solid
-    color-mix(
-      in srgb,
-      var(--identity-tab-color, var(--tab-group-color-gray-invert)) 90%,
-      transparent
-    ) !important;
+    border: var(--mod-containerhalo-thickness, 2.5px) solid
+      color-mix(
+        in srgb,
+        var(--identity-tab-color, var(--tab-group-color-gray-invert)) 90%,
+        transparent
+      ) !important;
+    opacity: var(--mod-containerhalo-active-opacity, 1) !important;
+    border-left: var(--mod-containerhalo-thickness, 2.5px) solid
+      color-mix(
+        in srgb,
+        var(--identity-tab-color, var(--tab-group-color-gray-invert)) 90%,
+        transparent
+      ) !important;
+  }
+
+  @media not -moz-pref("mod.containerhalo.hide-inactive") {
+    .tabbrowser-tab[usercontextid]:not([selected]):not([visuallyselected]):not([multiselected]):has(.tab-context-line)
+    .tab-background {
+      background-color: color-mix(
+        in srgb,
+        var(--identity-tab-color, var(--tab-group-color-gray-invert)) 5%,
+        transparent
+      ) !important;
+      border: var(--mod-containerhalo-thickness, 2.5px) solid
+        color-mix(
+          in srgb,
+          var(--identity-tab-color, var(--tab-group-color-gray-invert)) 45%,
+          transparent
+        ) !important;
+      opacity: var(--mod-containerhalo-inactive-opacity, 0.8) !important;
+      border-left: var(--mod-containerhalo-thickness, 2.5px) solid
+        color-mix(
+          in srgb,
+          var(--identity-tab-color, var(--tab-group-color-gray-invert)) 45%,
+          transparent
+        ) !important;
+    }
+  }
 }
 
-.tabbrowser-tab[usercontextid]:not([selected]):not([visuallyselected]):not([multiselected]):has(.tab-context-line)
-.tab-background {
-  background-color: color-mix(
-    in srgb,
-    var(--identity-tab-color, var(--tab-group-color-gray-invert)) 5%,
-    transparent
-  ) !important;
-  border: 2.5px solid
-    color-mix(
+@media -moz-pref("mod.containerhalo.hide-default-container") {
+  .tabbrowser-tab[usercontextid]:not([zenDefaultUserContextId="true"]):is([selected],
+  [visuallyselected],
+  [multiselected]):has(.tab-context-line)
+    .tab-background {
+    background-color: color-mix(
       in srgb,
-      var(--identity-tab-color, var(--tab-group-color-gray-invert)) 45%,
+      var(--identity-tab-color, var(--tab-group-color-gray-invert)) 10%,
       transparent
     ) !important;
-  opacity: 0.8 !important;
-  border-left: 2px solid
-    color-mix(
-      in srgb,
-      var(--identity-tab-color, var(--tab-group-color-gray-invert)) 45%,
-      transparent
-    ) !important;
+    border: var(--mod-containerhalo-thickness, 2.5px) solid
+      color-mix(
+        in srgb,
+        var(--identity-tab-color, var(--tab-group-color-gray-invert)) 90%,
+        transparent
+      ) !important;
+    opacity: var(--mod-containerhalo-active-opacity, 1) !important;
+    border-left: var(--mod-containerhalo-thickness, 2.5px) solid
+      color-mix(
+        in srgb,
+        var(--identity-tab-color, var(--tab-group-color-gray-invert)) 90%,
+        transparent
+      ) !important;
+  }
+
+  @media not -moz-pref("mod.containerhalo.hide-inactive") {
+    .tabbrowser-tab[usercontextid]:not([zenDefaultUserContextId="true"]):not([selected]):not([visuallyselected]):not([multiselected]):has(.tab-context-line)
+    .tab-background {
+      background-color: color-mix(
+        in srgb,
+        var(--identity-tab-color, var(--tab-group-color-gray-invert)) 5%,
+        transparent
+      ) !important;
+      border: var(--mod-containerhalo-thickness, 2.5px) solid
+        color-mix(
+          in srgb,
+          var(--identity-tab-color, var(--tab-group-color-gray-invert)) 45%,
+          transparent
+        ) !important;
+      opacity: var(--mod-containerhalo-inactive-opacity, 0.8) !important;
+      border-left: var(--mod-containerhalo-thickness, 2.5px) solid
+        color-mix(
+          in srgb,
+          var(--identity-tab-color, var(--tab-group-color-gray-invert)) 45%,
+          transparent
+        ) !important;
+    }
+  }
 }
 
 .tabbrowser-tab .tab-context-line {

@@ -1,0 +1,35 @@
+[
+  {
+    "property": "mod.containerhalo.hide-inactive",
+    "label": "Hide the halo around inactive container tabs",
+    "type": "checkbox",
+    "defaultValue": false
+  },
+  {
+    "property": "mod.containerhalo.hide-default-container",
+    "label": "Hide the halo on tabs in the Space's default container",
+    "type": "checkbox",
+    "defaultValue": false
+  },
+  {
+    "property": "mod.containerhalo.inactive-opacity",
+    "label": "Inactive container halo opacity:",
+    "type": "number",
+    "defaultValue": "0.8",
+    "placeholder": "0.8"
+  },
+  {
+    "property": "mod.containerhalo.active-opacity",
+    "label": "Active container halo opacity:",
+    "type": "number",
+    "defaultValue": "1",
+    "placeholder": "1"
+  },
+  {
+    "property": "mod.containerhalo.thickness",
+    "label": "Halo thickness (needs the px unit e.g. 2.5px):",
+    "type": "string",
+    "defaultValue": "2.5px",
+    "placeholder": "2.5px"
+  }
+]
