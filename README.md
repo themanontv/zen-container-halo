@@ -10,17 +10,17 @@ Ever find that little line a bit annoying and want a full "container" for your t
 ### Sine
 [Sine](https://github.com/CosmoCreeper/Sine) is a community mod manager for Zen and other Firefox-based browsers.
 
-1. [Install](https://github.com/CosmoCreeper/Sine#%EF%B8%8F-installation) the latest release of Sine.
-2. In Sine's settings, paste this repository `themanontv/zen-container-halo` into the Sine install box.
+[Install](https://github.com/CosmoCreeper/Sine#%EF%B8%8F-installation) the latest release of Sine and then find this mod in the [Sine Store](https://sineorg.github.io/store/)! It should show up in the mod section of your browser once Sine is installed and work immediately.
+
+#### Manual Install in Sine
+In Sine's settings, paste this repository `themanontv/zen-container-halo` into the Sine install box.
 
 ![image](images/sine_install.png "Image showing the local install box in Sine settings")
-
-I'm working on getting this added to the Sine Store...
 
 Sine installs straight from this repository, so you get updates as soon as they're published here.
 
 ### Zen Mods store
-Search for "Container Halo" in Zen's mod store. However, this method is now outdated as the store appears to be deprecated, only v1.0.0 is there.
+Search for "Container Halo" in Zen's mod store. However, this method is now outdated as the store appears to be deprecated for now, only v1.0.0 is there.
 
 ## Preferences
 You can customise how you want this mod to look to suit your needs and you can customise some of it's behaviour as well.
