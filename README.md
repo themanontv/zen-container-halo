@@ -16,7 +16,7 @@ Ever find that little line a bit annoying and want a full "container" for your t
 Sine installs straight from this repository, so you get updates as soon as they're published here.
 
 ### Zen Mods store
-Search for "Container Halo" in Zen's mod store.
+Search for "Container Halo" in Zen's mod store. However, this method is now outdated as the store appears to be deprecated, only v1.0.0 is there.
 
 ## Preferences
 You can customise how you want this mod to look to suit your needs and you can customise some of it's behaviour as well.
