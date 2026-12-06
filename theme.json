@@ -1,7 +1,7 @@
 {
   "id": "zen-container-halo",
   "name": "Container Halo",
-  "description": "A mod for zen browser that highlights Firefox containers around the whole tab, even while inactive.",
+  "description": "A mod for the Zen browser that highlights Firefox containers around the whole tab, even while inactive.",
   "homepage": "https://github.com/themanontv/zen-container-halo",
   "image": "https://raw.githubusercontent.com/themanontv/zen-container-halo/main/images/containers.png",
   "style": {
@@ -10,6 +10,7 @@
   "preferences": "src/preferences.json",
   "readme": "https://raw.githubusercontent.com/themanontv/zen-container-halo/main/README.md",
   "author": "themanontv",
+  "ai": "partial",
   "version": "1.2.0",
   "tags": ["containers", "tabs", "halo", "highlight"],
   "createdAt": "2025-10-20",
